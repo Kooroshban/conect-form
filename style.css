@@ -1,0 +1,35 @@
+@font-face {
+  font-family: dada;
+  src: url(./font/qkBbXvYC6trAT7RVLtw.woff2);
+}
+* {
+  font-family: dada;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(223, 241, 231);
+}
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  background: #fff;
+  border: none;
+  border-radius: 16px;
+}
+input {
+  display: flex;
+  border-radius: 8px;
+}
+input[type="text"]
+{ 
+
+
+}
+input[type="email"]{
+    
+}
